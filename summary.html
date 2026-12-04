@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spending Summary - SubFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">SubFlow</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">My Subscriptions</a></li>
+      <li><a href="summary.html" class="active">Spending Summary</a></li>
+      <li><button onclick="logoutUser()" class="btn btn-outline">Logout</button></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h2 class="section-heading">Spending Overview</h2>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Monthly Burn Rate</h3>
+        <div id="monthlyTotal" class="stat-value">₹0</div>
+      </div>
+      <div class="card">
+        <h3>Yearly Projection</h3>
+        <div id="yearlyTotal" class="stat-value">₹0</div>
+      </div>
+      <div class="card">
+        <h3>Active Services</h3>
+        <div id="activeCount" class="stat-value">0</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="section-heading">Spending by Category (Monthly Equivalent)</h3>
+      <div id="categoryBreakdown"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SubFlow — Sem 1 Web Lab Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
